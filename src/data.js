@@ -8,9 +8,9 @@ export const DATA = {
   /* ── Identity ── */
   name:     "Chinmaya Lad",
   initials: "CL.",
-  title:    "Software Development Engineer",
+  title:    "Software Engineer II",
   tagline:  "Distributed systems · Machine learning · Scale",
-  status:   "Open to new roles",
+  status:   "Software Engineer II at Axon",
   location: "Seattle, WA",
 
   /* ── Hero ── */
@@ -27,13 +27,13 @@ export const DATA = {
   /* ── About ── */
   about: {
     meta: [
-      { label: "Currently",    value: "Open to opportunities" },
+      { label: "Currently",    value: "Software Engineer II at Axon" },
       { label: "Based in",     value: "Seattle, WA" },
       { label: "Education",    value: "M.S. Computer Science · University at Buffalo" },
       { label: "Interests",    tags: ["Distributed Systems", "ML/AI Infrastructure", "System Design", "Robotics"] },
     ],
     bio: [
-      "I'm a software engineer with a focus on large-scale distributed systems and machine learning infrastructure. Most recently, I led pricing infrastructure work at AWS — scaling across 7 global partitions, cutting artifact generation latency by 64%, and shipping IPv6 dual-stack architecture.",
+      "I'm a software engineer with a focus on large-scale distributed systems and machine learning infrastructure. I'm currently a Software Engineer II at Axon, building and maintaining cloud services used by mission-critical Axon devices, with an emphasis on availability and data integrity. Previously, I led pricing infrastructure work at AWS — scaling across 7 global partitions, cutting artifact generation latency by 64%, and shipping IPv6 dual-stack architecture.",
       "My background spans both industry and research. At UB I worked on semi-supervised learning, reaching 94.2% F1 on a benchmark that stumped several prior approaches. Earlier, at e-Yantra, I built robotics programming tools for engineering students across India.",
       "I care about systems that are both fast and correct — and about understanding problems deeply before touching a keyboard.",
     ],
@@ -44,9 +44,18 @@ export const DATA = {
   ─────────────────────────────────────────────────────── */
   experience: [
     {
+      role:      "Software Engineer II",
+      company:   "Axon",
+      dates:     "May 2026 — Present",
+      location:  "Seattle, WA",
+      desc:      "Building and maintaining cloud services used by mission-critical Axon devices, ensuring availability and integrity.",
+      highlights: [],
+      tech: ["Kubernetes", "Docker", "Scala", "Go", "ArgoCD"],
+    },
+    {
       role:      "Software Development Engineer II",
       company:   "Amazon Web Services",
-      dates:     "Apr 2022 — Present",
+      dates:     "Apr 2022 — Apr 2026",
       location:  "Seattle, WA",
       desc:      "Pricing infrastructure team — global scale, high availability, and correctness at the intersection of AWS's commercial core.",
       highlights: [
@@ -62,7 +71,7 @@ export const DATA = {
       company:   "Amazon Web Services",
       dates:     "Apr 2021 — Mar 2022",
       location:  "Seattle, WA",
-      desc:      "Initial SDE role on the pricing team before promotion to SDE II.",
+      desc:      "Built the tooling and pipelines that scaled AWS pricing onboarding from 40+ teams to new global markets.",
       highlights: [
         "Built data pipeline to ingest and validate pricing metadata from 40+ service teams",
         "Automated pricing region onboarding with custom tooling, cutting launch time 80% from 5 weeks to 1 week",
